@@ -34,18 +34,37 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Herotomo Fazry",
-    "alternateName": "herokoding",
-    "jobTitle": "Web Developer",
-    "url": "https://herokoding.web.id/",
-    "email": "mailto:herozdevstudio@gmail.com",
-    "telephone": "+6287885546629",
-    "address": { "@type": "PostalAddress", "addressLocality": "Jakarta Timur", "addressCountry": "ID" },
-    "knowsAbout": ["PHP", "Laravel", "CodeIgniter", "JavaScript", "MySQL", "Web Development", "SEO"],
-    "knowsLanguage": ["id", "en"],
-    "worksFor": { "@type": "Organization", "name": "PT. Energy Logistics" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "STMIK Nusa Mandiri" }
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://herokoding.web.id/#person",
+        "name": "Herotomo Fazry",
+        "alternateName": ["herokoding", "HeroKoding"],
+        "jobTitle": "Web Developer & Back-End Engineer",
+        "url": "https://herokoding.web.id/",
+        "email": "herozdevstudio@gmail.com",
+        "telephone": "+6287885546629",
+        "address": { "@type": "PostalAddress", "addressLocality": "Jakarta Timur", "addressCountry": "ID" },
+        "sameAs": [
+          "https://github.com/herokoding",
+          "https://www.instagram.com/hero_koding/",
+          "https://energy-logistics.co.id/"
+        ],
+        "knowsAbout": ["PHP", "Laravel", "CodeIgniter", "JavaScript", "MySQL", "Web Development", "SEO"],
+        "knowsLanguage": ["id", "en"],
+        "worksFor": { "@type": "Organization", "name": "PT. Energy Logistics" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "STMIK Nusa Mandiri" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://herokoding.web.id/#website",
+        "url": "https://herokoding.web.id/",
+        "name": "herokoding — Herotomo Fazry",
+        "alternateName": "herokoding",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://herokoding.web.id/#person" }
+      }
+    ]
   }
   </script>
 </head>
